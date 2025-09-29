@@ -41,7 +41,7 @@ export class CircuitBreaker {
     if (this.state === CircuitState.HALF_OPEN) {
       this.state = CircuitState.CLOSED;
       console.log(
-        "Circuit breaker transitioning to CLOSED state - device recovered"
+        "Circuit breaker transitioning to CLOSED state - service recovered"
       );
     }
   }
@@ -53,7 +53,7 @@ export class CircuitBreaker {
       this.state = CircuitState.OPEN;
       this.nextAttemptTime = Date.now() + this.config.resetTimeout;
       console.log(
-        "Circuit breaker transitioning to OPEN state - device still failing"
+        "Circuit breaker transitioning to OPEN state - service still failing"
       );
     } else if (
       this.state === CircuitState.CLOSED &&

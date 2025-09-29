@@ -24,7 +24,7 @@ The circuit breaker operates in three distinct states:
 
 ### 3. **HALF-OPEN** (Testing Recovery)
 
-- Allows a limited number of calls to test device recovery
+- Allows a limited number of calls to test service recovery
 - If call succeeds: transitions back to CLOSED state
 - If call fails: transitions back to OPEN state
 
@@ -133,7 +133,7 @@ Body: quia et suscipit...
 User ID: 1
 ===================
 
-=== Simulating Device Failures ===
+=== Simulating Service Failures ===
 Attempt 1:
 Fetching post with ID: 999999 (Circuit state: CLOSED)
 Failed to log post data: Error: Request failed with status code 404
