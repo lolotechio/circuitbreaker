@@ -68,9 +68,9 @@ class ApiService {
   }
 }
 
-// Demo function to simulate device failures
-async function simulateDeviceFailure(apiService: ApiService): Promise<void> {
-  console.log("\n=== Simulating Device Failures ===");
+// Demo function to simulate service failures
+async function simulateServiceFailure(apiService: ApiService): Promise<void> {
+  console.log("\n=== Simulating Service Failures ===");
 
   // Try to call a non-existent endpoint to trigger failures
   for (let i = 1; i <= 5; i++) {
@@ -97,7 +97,7 @@ async function main() {
   await apiService.logPostData(1);
 
   // Then simulate failures to demonstrate circuit breaker
-  await simulateDeviceFailure(apiService);
+  await simulateServiceFailure(apiService);
 
   console.log("\n=== Waiting for circuit breaker reset ===");
   console.log("Waiting 12 seconds for circuit breaker to reset...");
