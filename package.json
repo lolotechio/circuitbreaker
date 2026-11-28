@@ -1,7 +1,7 @@
 {
-  "name": "api-demo",
+  "name": "circuitbreaker",
   "version": "1.0.0",
-  "description": "A minimal TypeScript demo that calls a public API",
+  "description": "Circuit Breaker pattern (CLOSED / OPEN / HALF-OPEN) implemented in TypeScript to protect API calls from cascading failures",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
@@ -15,5 +15,14 @@
     "@types/node": "^20.0.0",
     "typescript": "^5.0.0",
     "ts-node": "^10.9.0"
-  }
+  },
+  "keywords": [
+    "circuit-breaker",
+    "resilience",
+    "fault-tolerance",
+    "typescript",
+    "design-patterns",
+    "microservices"
+  ],
+  "author": "Lucian Olosutean (https://lolotech.io)"
 }
